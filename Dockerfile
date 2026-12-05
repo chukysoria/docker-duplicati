@@ -1,6 +1,6 @@
 # check=skip=SecretsUsedInArgOrEnv
 # syntax=docker/dockerfile:1@sha256:87999aa3d42bdc6bea60565083ee17e86d1f3339802f543c0d03998580f9cb89
-ARG BUILD_FROM=ghcr.io/chukysoria/baseimage-ubuntu:v1.0.16-resolute@sha256:026d2895e8d8460fff2ef2558c755565fe604407616c3acc03fc26674e884fa5
+ARG BUILD_FROM=ghcr.io/chukysoria/baseimage-ubuntu:v1.0.17-resolute@sha256:dbca2934112486b83cdd8634836c98ab78266276c41192a2282af711e75e2c09
 FROM ${BUILD_FROM} 
 
 # set version label
