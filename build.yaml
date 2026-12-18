@@ -1,4 +1,4 @@
 ---
 build_from:
-  x86_64: ghcr.io/chukysoria/baseimage-ubuntu:v1.0.17-resolute@sha256:dbca2934112486b83cdd8634836c98ab78266276c41192a2282af711e75e2c09
-  armv7: ghcr.io/chukysoria/baseimage-ubuntu:v1.0.17-resolute@sha256:dbca2934112486b83cdd8634836c98ab78266276c41192a2282af711e75e2c09
+  x86_64: ghcr.io/chukysoria/baseimage-ubuntu:v1.0.18-resolute@sha256:8c05e6fbc09d3dd19f6bcb4c70b52ff461f90bf235b0be743bee0f3d454324f9
+  armv7: ghcr.io/chukysoria/baseimage-ubuntu:v1.0.18-resolute@sha256:8c05e6fbc09d3dd19f6bcb4c70b52ff461f90bf235b0be743bee0f3d454324f9
